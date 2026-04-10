@@ -1,0 +1,65 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+backend/.env
+frontend/.env
+discord-bot/.env
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Node / frontend
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.cache/
+.vite/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/.eslintcache
+
+# Project runtime output
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+e2e_briefing*.png
+*.tmp
+*.temp
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
